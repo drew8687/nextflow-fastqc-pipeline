@@ -1,0 +1,5 @@
+=== RÉSUMÉ DU CONTRÔLE QUALITÉ FASTQ ===
+Date: Mon Jul 27 18:11:27 CEST 2026
+Nombre de rapports: 1
+
+Pipeline terminé avec succès !
